@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Marcos Vinicius! 👋
 
-<!--
-**coderonin-dev/coderonin-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Full-Stack Developer | ADS Student
 
-Here are some ideas to get you started:
+I'm a Brazilian developer in training, currently studying Systems Analysis and Development (ADS).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm focused on building practical web applications, improving my programming skills, and developing a strong foundation in software engineering.
+
+### 💻 Technologies I'm Learning
+
+- **Frontend:** HTML, CSS, JavaScript, React
+- **Backend:** Node.js, Express
+- **Database:** PostgreSQL
+- **Tools:** Git, GitHub, VS Code, Linux
+- **Currently exploring:** TypeScript, APIs, Cybersecurity and Cloud Computing
+
+### 🚀 Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [Smart Manager](https://github.com/coderonin-dev/smart-manager) | Full-stack project management application in development | React, TypeScript, Node.js |
+| [My Portfolio](https://github.com/coderonin-dev/meu-portifolio) | Personal developer portfolio | React, JavaScript, CSS |
+
+### 🎯 Current Goals
+
+- Strengthen my Full-Stack and Backend development skills.
+- Build practical projects and improve code quality.
+- Learn software architecture, APIs and database management.
+- Prepare for international opportunities in technology.
+
+### 📫 Contact
+
+- **GitHub:** [@coderonin-dev](https://github.com/coderonin-dev)
+
+---
+
+*Learning, building and improving one commit at a time.* 🚀
